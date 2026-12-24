@@ -1,8 +1,8 @@
 {
-  "version": "3.0.0",
-  "mandatory": false,
-  "download_url": ""download_url": "https://github.com/Dehasa/civilflow-updates/releases/download/v.3.0.0/CivilFlow.Studio.v3.0.exe",
-  "sha256": "0560F3220EC41CF337873D4DADBDA8E60D83E8511B3B99789FA54B51C11CB58D",
-  "notes_tr": "Yol Takibi (Enkesit/Plan/Boykesit senkronu), Tip Kesit önizleme ve çoklu proje iyileştirmeleri.",
-  "notes_en": "Road Tracking (synchronized cross-section/plan/profile), Assembly preview and multi-project improvements."
+    "version":  "4.0.0",
+    "downloadUrl":  "https://github.com/Dehasa/pkt-motoru-updates/releases/download/v4.0.0/Civil_3D_PKT_Motoru.exe",
+    "sha256":  "633AC052881EB7873A1A78B13C72CE3EF366BE9B472B9F561AF68DBE6B55D149",
+    "releaseDate":  "2026-12-24",
+    "releaseNotes":  "PKT Motoru By.Cicek_v04 guncellemesi.",
+    "mandatory":  false
 }
